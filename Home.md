@@ -1,6 +1,6 @@
 **_Welcome to the HealthPal-REST-API wiki!_**
 
 * [[Home|Home – Project Overview & API Organization]]
-* [[Architecture|System Architecture]]
+* [[Architecture|Architecture – System Design & Technical Motivation]]
 * [[API-Documentation|API Documentation (Swagger)]]
 * [[Testing-Report|Testing Report]]
