@@ -1,4 +1,4 @@
-Welcome to the HealthPal-REST-API wiki!
+**_Welcome to the HealthPal-REST-API wiki!_**
 
 * [[Home|Project Overview]]
 * [[Architecture|System Architecture]]
