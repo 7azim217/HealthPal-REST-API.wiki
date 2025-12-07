@@ -3,7 +3,7 @@
 ##  Live Swagger UI
 All endpoints are **fully documented and interactive** in Swagger UI:
 - **Local**: `http://localhost:3000/api-docs`
-- **Production**: `[Your Deployed URL]/api-docs`
+- **Production**: ` https://devona-unadjunctive-kaylin.ngrok-free.dev `
 
 >  Swagger is auto-generated from JSDoc comments using `swagger-jsdoc` and `swagger-ui-express`.
 
