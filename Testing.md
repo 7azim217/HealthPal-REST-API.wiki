@@ -14,7 +14,7 @@ We used **manual, scenario-based testing** via **Swagger UI** during development
 
 ### Feature 1: Consultations
 -  Patient books consultation → `needs_translation: true` if languages differ
--  `mode: "audio"` accepted; invalid modes rejected
+-  `mode: "audio" and "chat"` accepted
 -  Doctor updates status → only their consultations
 
 ### Feature 2: Medical Sponsorship
